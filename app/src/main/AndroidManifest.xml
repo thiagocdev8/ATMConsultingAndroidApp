@@ -12,6 +12,19 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ATMConsultingAndroidApp">
         <activity
+            android:name=".ContatoActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ServicosActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ClienteActivity"
+            android:exported="false" />
+        <activity
+            android:name=".EmpresaActivity"
+            android:exported="false"
+            android:theme="@style/Theme.ATMConsultingAndroidApp" />
+        <activity
             android:name=".MainActivity"
             android:exported="true">
             <intent-filter>
